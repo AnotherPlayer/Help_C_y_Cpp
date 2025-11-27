@@ -1,8 +1,10 @@
-/* Realice un programa que solicite al usuario que piense un número que piense un número entero entre el 1 y el 100.
-   El programa debe generar un número aleatorio en ese mismo rango [1-100], e indicarle al usuario si el nuúmero que digito
-   es menor o mayor al número aleatorio, así hasta que lo adivine. y por último mostrarle el número de intento que llevo
+/*
+Realice un programa que solicite al usuario que piense un nï¿½mero que piense un nï¿½mero entero entre el 1 y el 100.
+El programa debe generar un nï¿½mero aleatorio en ese mismo rango [1-100], e indicarle al usuario si el nuï¿½mero que digito
+es menor o mayor al nï¿½mero aleatorio, asï¿½ hasta que lo adivine. y por ï¿½ltimo mostrarle el nï¿½mero de intento que llevo
    
-   variable = limite_inferior + rand() % (limite_superior + 1 - limite_inferior) */
+variable = limite_inferior + rand() % (limite_superior + 1 - limite_inferior)
+*/
 
 #include<iostream>
 #include<stdlib.h>
@@ -14,7 +16,7 @@ int main(){
 	
 	int numero, dato, contador=0;
 	
-	srand(time(NULL)); // GENERA UN NÚMERO ALEATORIO
+	srand(time(NULL)); // GENERA UN Nï¿½MERO ALEATORIO
 	
 	dato = 1 + rand() % (100);
 	

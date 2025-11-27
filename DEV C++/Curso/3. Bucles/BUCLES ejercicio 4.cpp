@@ -1,6 +1,6 @@
 /*4. Escriba un programa que tome cada 4 horas la temperatura exterior, 
-leyéndola durante un período de 24 horas. Es decir, debe leer 6 temperaturas. 
-Calcule la temperatura media del día, la temperatura más alta y la más baja.*/
+leyï¿½ndola durante un perï¿½odo de 24 horas. Es decir, debe leer 6 temperaturas. 
+Calcule la temperatura media del dï¿½a, la temperatura mï¿½s alta y la mï¿½s baja.*/
 
 #include<iostream>
 #include<conio.h>

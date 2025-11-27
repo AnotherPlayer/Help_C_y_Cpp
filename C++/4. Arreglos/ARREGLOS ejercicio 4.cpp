@@ -1,6 +1,5 @@
-// Escribe un programa que defina un vector de números y muestre en la salida estándar el vector en orden inverso—del último al primer elemento.
+// Escribe un programa que defina un vector de nï¿½meros y muestre en la salida estï¿½ndar el vector en orden inversoï¿½del ï¿½ltimo al primer elemento.
 
-#include<iostream>
 #include<iostream>
 
 using namespace std;

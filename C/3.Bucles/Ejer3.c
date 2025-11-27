@@ -1,5 +1,5 @@
 /*
-Ejercicio 16: Realice un programa que calcule la descomposici�n en factores primos de un n�mero entero.
+Realice un programa que calcule la descomposición en factores primos de un número entero.
 Por ejemplo: 20 = 2*2*5.
 */
 
